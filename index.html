@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material-kasten Schillerschule</title>
+
+<script>
+const button =
+document.getElementById('addTextarea')
+;
+const container =
+document.getElementById('container')
+;
+button.addEventListener('click', )
+{
+    const textarea =
+    document.createElement('textarea');
+    textarea.placeholder = "Schüler/in";
+    container.appendChild(textarea);
+};
+
+</script>
+
+    <style>
+    .Titel {
+        text-align: center;
+    }
+
+    .Top-section {
+        background-color: rgb(248, 141, 63);
+    }
+
+    .hr {
+        height: 3px;
+        border: 3px;
+        background-color: black;
+    }
+
+    .Lager {
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .ImLager {
+        text-align: center;
+        text-decoration: underline;
+    }
+
+    .Ausleih {
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .ImAusleih {
+        text-align: center;
+        text-decoration: underline;
+    }
+
+    .Schüler {
+        text-align: center;
+        resize: none;
+    }
+
+   .Schulmaterial {
+    text-align: center;
+        resize: none;
+   }
+    </style>
+</head>
+
+<body>
+    <div class="Top-section">
+    <h2 class="Titel">Material Kasten</h2>
+    <h4 class="Titel">Ein Schillerschulprojekt von:</h4>
+
+    <p class="Titel">
+    Fouad
+    <br>
+    Antonio
+    <br>
+    Nikolaj</p>
+    <p>Schillerschule,
+        <br>
+        Goethestraße 109, 63067 Offenbach am Main
+    </p>
+    <hr class="hr">
+    </div>
+
+    <div class="Lager">
+<h3 class="ImLager">Im Lager:</h3>
+<p>4x Taschenrechner</p>
+
+<p>3x Spitzer</p>
+
+<p>2x Schere</p>
+
+<p>3x Kleber</p>
+
+<p>2x Geodreieck</p>
+
+<p>4x Tipexx</p>
+
+<p>5x (Text) Marker</p>
+
+<p>4x Bleistifte</p>
+
+<p>2x Zirkel</p>
+
+<p>10x Kugelschreiber</p>
+
+<p>1x Radiergummi</p>
+
+    </div>
+
+    <div class="Ausleih">
+<h3 class="ImAusleih">Im Ausleih</h3>
+
+<textarea class="Schüler"rows="1" cols="10" placeholder="Schüler/in"></textarea> <textarea class="Schulmaterial"rows="1" cols="20" placeholder="Schulmaterial"></textarea>
+    <br>
+<textarea class="Schüler"rows="1" cols="10"  placeholder="Schüler/in"></textarea> <textarea class="Schulmaterial"rows="1" cols="20" placeholder="Schulmaterial"></textarea>
+    <br>
+<textarea class="Schüler"rows="1" cols="10"  placeholder="Schüler/in"></textarea> <textarea class="Schulmaterial"rows="1" cols="20" placeholder="Schulmaterial"></textarea>
+    <br>
+<textarea class="Schüler"rows="1" cols="10"  placeholder="Schüler/in"></textarea> <textarea class="Schulmaterial"rows="1" cols="20" placeholder="Schulmaterial"></textarea>
+    <br>
+<textarea class="Schüler"rows="1" cols="10"  placeholder="Schüler/in"></textarea> <textarea class="Schulmaterial"rows="1" cols="20" placeholder="Schulmaterial"></textarea>
+    </div>
+
+<button id="addTextarea">Neues Textfeld erstellen</button>
+<div id="container"></div>
+
+</body>
+</html>
